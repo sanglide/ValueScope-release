@@ -1,0 +1,28 @@
+schema_version: 1
+
+limits:
+  max_document_chars: 24000
+  max_diff_chars: 90000
+  max_file_snapshot_chars: 24000
+  max_history_records: 12
+  max_hypotheses: 8
+
+thresholds:
+  minimum_profile_confidence: 0.50
+  minimum_evidence_confidence: 0.75
+  minimum_priority_score: 60
+
+history:
+  enabled: true
+  include_local_git: true
+  include_github: false
+
+memory:
+  profile_cache_enabled: true
+  profile_cache_path: .valuescope/cache/profiles
+  prediction_memory_enabled: false
+
+output:
+  include_model_prompts: false
+  include_raw_model_responses: false
+

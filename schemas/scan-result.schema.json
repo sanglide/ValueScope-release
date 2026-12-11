@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/valuescope/scan-result.schema.json",
+  "title": "ValueScope scan result",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_metadata",
+    "request",
+    "project_profile",
+    "hypotheses",
+    "history_assessments",
+    "evidence_assessments",
+    "project_ranking",
+    "issue_candidates",
+    "result_sha256"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "run_metadata": { "type": "object" },
+    "request": {
+      "type": "object",
+      "required": ["repository", "repo_path", "base_revision", "target_revision", "cutoff"]
+    },
+    "project_profile": {
+      "type": "object",
+      "required": ["summary", "commitments"]
+    },
+    "hypotheses": { "type": "array" },
+    "history_assessments": { "type": "array" },
+    "evidence_assessments": { "type": "array" },
+    "project_ranking": { "type": "array" },
+    "issue_candidates": { "type": "array" },
+    "result_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  },
+  "additionalProperties": true
+}
+

@@ -1,0 +1,31 @@
+schema_version: 1
+projects:
+  - repository: actualbudget/actual
+    branch: master
+  - repository: AppFlowy-IO/AppFlowy
+    branch: main
+  - repository: calcom/cal.diy
+    branch: main
+  - repository: formbricks/formbricks
+    branch: main
+  - repository: hoppscotch/hoppscotch
+    branch: main
+  - repository: immich-app/immich
+    branch: main
+  - repository: localsend/localsend
+    branch: main
+  - repository: mastodon/mastodon
+    branch: main
+  - repository: mattermost/mattermost
+    branch: master
+  - repository: open-webui/open-webui
+    branch: main
+  - repository: paperless-ngx/paperless-ngx
+    branch: dev
+  - repository: twentyhq/twenty
+    branch: main
+  - repository: usememos/memos
+    branch: main
+  - repository: zulip/zulip
+    branch: main
+

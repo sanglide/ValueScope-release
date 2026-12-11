@@ -1,0 +1,47 @@
+schema_version: 1
+
+l1:
+  L1_SD_THOUGHT: Freedom to cultivate one's own ideas and abilities.
+  L1_SD_ACTION: Freedom to determine one's own actions.
+  L1_STIMULATION: Excitement, novelty, and change.
+  L1_HEDONISM: Pleasure and sensuous gratification.
+  L1_ACHIEVEMENT: Success according to social standards.
+  L1_POWER_DOMINANCE: Power through control over people.
+  L1_POWER_RESOURCES: Power through control of material and social resources.
+  L1_FACE: Security and power through maintaining public image and avoiding humiliation.
+  L1_SECURITY_PERSONAL: Safety in one's immediate environment.
+  L1_SECURITY_SOCIETAL: Safety and stability in wider society.
+  L1_TRADITION: Maintaining cultural, family, or religious traditions.
+  L1_CONFORMITY_RULES: Compliance with rules, laws, and formal obligations.
+  L1_CONFORMITY_INTERPERSONAL: Avoidance of upsetting or harming other people.
+  L1_HUMILITY: Recognizing one's insignificance in the larger scheme of things.
+  L1_BENEVOLENCE_DEPENDABILITY: Being reliable and trustworthy to one's in-group.
+  L1_BENEVOLENCE_CARING: Devotion to the welfare of in-group members.
+  L1_UNIVERSALISM_CONCERN: Commitment to equality, justice, and protection for all people.
+  L1_UNIVERSALISM_NATURE: Preservation of the natural environment.
+  L1_UNIVERSALISM_TOLERANCE: Acceptance and understanding of people who are different.
+
+l2:
+  HV1: Conformity
+  HV2: Pleasure
+  HV3: Dignity
+  HV4: Inclusiveness
+  HV5: Sense of Belonging
+  HV6: Freedom
+  HV7: Independence
+  HV8: Wealth
+  HV9: Privacy
+  HV10: Security
+
+l3:
+  SV1: Trust
+  SV2: Correctness
+  SV3: Compatibility
+  SV4: Portability
+  SV5: Reliability
+  SV6: Efficiency
+  SV7: Energy Preservation
+  SV8: Usability
+  SV9: Accessibility
+  SV10: Longevity
+
