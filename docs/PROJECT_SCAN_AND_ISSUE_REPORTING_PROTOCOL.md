@@ -35,10 +35,10 @@ For each decision, record the repository, snapshot time, evidence for Criteria
 
 1. Apply Criteria 1, 2, 3, and 5 to the 1,000-repository sampling frame.
 2. Exclude the 14 repositories previously used for development or exploration.
-3. Order the remaining repositories by
-   `SHA256("valuescope-2026:" + owner/name)`.
-4. Review Criterion 4 in that order. At the same time, assign the repository's
-   domain, primary stack, and governance mode.
+3. Randomly order the remaining repositories using the fixed random seed `2026`.
+   Record the seed so the same sample can be reproduced.
+4. Review Criterion 4 in the randomized order. At the same time, assign the
+   repository's domain, primary stack, and governance mode.
 5. Select eight repositories from each domain, for 48 repositories in total:
 
 | Domain | Quota |
