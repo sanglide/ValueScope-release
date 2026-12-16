@@ -2,8 +2,10 @@
 
 ## 1. Repository Selection Criteria
 
-Criteria 1-5 apply to every repository. Criterion 6 applies to the final cohort.
-Use one recorded UTC snapshot date for all time windows and counts.
+The sampling frame is the 1,000 public, non-archived, non-fork GitHub repositories
+with the most Stars on one recorded UTC snapshot date. Sort by Stars in descending
+order and use `owner/name` as the tie-break. Criteria 1-5 apply within this frame;
+Criterion 6 applies to the final cohort.
 
 1. **Active maintenance.** During the previous 180 days, the default branch must
    contain at least one non-bot production-code commit, or the project must publish
@@ -22,17 +24,46 @@ Use one recorded UTC snapshot date for all time windows and counts.
    12 commits with an authentic first parent and a production-code change. Exclude
    merge-only and non-production changes. Each selected diff must change at most
    30 files and remain within the configured 90,000-character limit.
-6. **Cohort diversity.** Before scanning, label each eligible repository by
-   application domain, primary technical stack, and governance mode. The expanded
-   cohort should cover at least four domains, four stack families, and company-led,
-   foundation-led, and community-led governance when eligible candidates exist.
-   No domain or stack may exceed 40%, no governance mode may exceed 60%, and no
-   GitHub owner or product family may contribute more than two repositories.
+6. **Cohort diversity.** Label each selected repository by application domain,
+   primary technical stack, and governance mode. The final cohort must follow the
+   quotas and limits below.
 
 For each decision, record the repository, snapshot time, evidence for Criteria
-1-6, and `include`, `exclude`, or `uncertain`. Report an unmet diversity constraint
-instead of silently relaxing it. The existing 14 projects are a reference cohort,
-not an exhaustive sample.
+1-6, and `include`, `exclude`, or `uncertain`.
+
+### Final cohort selection
+
+1. Apply Criteria 1, 2, 3, and 5 to the 1,000-repository sampling frame.
+2. Exclude the 14 repositories previously used for development or exploration.
+3. Order the remaining repositories by
+   `SHA256("valuescope-2026:" + owner/name)`.
+4. Review Criterion 4 in that order. At the same time, assign the repository's
+   domain, primary stack, and governance mode.
+5. Select eight repositories from each domain, for 48 repositories in total:
+
+| Domain | Quota |
+|---|---:|
+| Personal data, content, and document management | 8 |
+| Collaboration, community, and platform governance | 8 |
+| Developer, API, data, and AI tools | 8 |
+| Business, payments, forms, and scheduling | 8 |
+| Infrastructure, administration, security, and observability | 8 |
+| Creative, educational, scientific, and public-interest software | 8 |
+
+The final cohort must cover at least four primary stack families and all three
+governance modes when eligible candidates exist. No stack may exceed 40% of the
+cohort, no GitHub owner may contribute more than two repositories, and each product
+family may contribute only one repository.
+
+After selecting 48 repositories, keep the next four eligible repositories in each
+domain as a 24-repository reserve list. A reserve may replace a selected repository
+only when the selected repository is ineligible, unavailable, duplicated, unsafe to
+study, or technically impossible to scan. Never replace a repository because
+ValueScope finds no issue or produces an uninteresting result.
+
+Criterion 4 does not need to be evaluated for every repository that passes the
+automatic checks. Stop after the main and reserve quotas are filled. If a quota
+cannot be filled, report the shortfall instead of silently changing the rule.
 
 ## 2. Existing Reference Projects and Issue Records
 
